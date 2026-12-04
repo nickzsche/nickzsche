@@ -17,12 +17,33 @@ function render(data){
  const months=[];let last="";for(let w=0;w<12;w++){const label=new Date(start+w*7*day).toISOString().slice(0,7);if(label!==last){months.push(`<text x="${37+w*29}" y="169" fill="#a9b7a6" font-size="10">${["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][Number(label.slice(5))-1]}</text>`);last=label}}
  return `<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460"><rect x="1" y="1" width="958" height="458" rx="13" fill="#101613" stroke="#3d4a40"/><g font-family="monospace">${metrics}<path d="M20 124H940M434 140V407M20 419H940" stroke="#35463a"/><text x="35" y="148" font-size="12" fill="#c4ff64" letter-spacing="1.3">12-WEEK COMMIT HEATMAP</text>${months.join("")}${grid}<text x="37" y="367" font-size="10" fill="#a9b7a6">LESS</text>${[0,1,3,8,15].map((v,i)=>`<rect x="${80+i*25}" y="355" width="18" height="14" rx="2" fill="${color(v)}"/>`).join("")}<text x="213" y="367" font-size="10" fill="#a9b7a6">MORE</text><text x="465" y="140" font-size="12" fill="#c4ff64" letter-spacing="1.3">COMMITS / PROJECT</text>${bars}<text x="25" y="444" font-size="11" fill="#a9b7a6">${dates[0]} — ${data.end} UTC · DEFAULT BRANCHES · MERGES INCLUDED</text><text x="935" y="444" font-size="11" fill="#c4ff64" text-anchor="end">PUBLIC DATA / GITHUB</text></g></svg>`;
 }
-function timeline(data){
- const rows=data.repos.flatMap(r=>r.recent.map(c=>({...c,repo:r.name}))).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,6);
- const safe=s=>esc(s).replace(/\|/g,"&#124;").replace(/[\r\n]/g," ").replace(/`/g,"&#96;").replace(/\[/g,"&#91;").replace(/\]/g,"&#93;");
- return ["<!-- activity:start -->","| Project | Recent change | Commit |","| :--- | :--- | :--- |",...rows.map(c=>`| [${c.repo}](https://github.com/nickzsche/${c.repo}) | ${safe(c.message.slice(0,100))} | [\`${c.sha.slice(0,7)}\`](https://github.com/nickzsche/${c.repo}/commit/${c.sha}) |`),"<!-- activity:end -->"].join("\n");
+function recentRows(data){
+ return data.repos.flatMap(r=>r.recent.map(c=>({...c,repo:r.name}))).sort((a,b)=>b.date.localeCompare(a.date)||a.sha.localeCompare(b.sha)).slice(0,6);
 }
 
+function cleanText(s){
+ return Array.from(String(s).replace(/[\x00-\x1f\x7f-\x9f\u202a-\u202e\u2066-\u2069]/g," ").replace(/\s+/g," ").trim());
+}
+
+function shorten(s,n){
+ const a=cleanText(s);return a.length>n?a.slice(0,n-1).join("")+"…":a.join("");
+}
+
+function renderCommit(c,index){
+ const match=c.message.match(/^([a-z]+)(?:\([^)]*\))?!?:\s*/i);
+ const kind=match?match[1].toUpperCase():"COMMIT";
+ const colors={FIX:"#c4ff64",FEAT:"#64d5ed",DOCS:"#a79aff",TEST:"#ffc469",CI:"#80c5ad",CHORE:"#aab8aa",REFACTOR:"#f5a3ce"};
+ const color=colors[kind]||"#c4ff64";
+ const message=shorten(match?c.message.slice(match[0].length):c.message,83);
+ const day=c.date.slice(0,10);
+ return `<svg xmlns="http://www.w3.org/2000/svg" width="960" height="78" viewBox="0 0 960 78"><title>${esc(c.repo+" — "+shorten(c.message,180)+" — "+c.sha.slice(0,7))}</title><rect x="1" y="1" width="958" height="76" rx="10" fill="#101613" stroke="#3d4a40"/><rect x="1" y="10" width="3" height="58" rx="1.5" fill="${color}"/><g font-family="monospace"><rect x="17" y="16" width="42" height="46" rx="7" fill="#202c23"/><path d="M38 21V33M38 45V57" stroke="${color}" stroke-width="1.7"/><circle cx="38" cy="39" r="6.5" stroke="${color}" stroke-width="1.8" fill="#202c23"/><circle cx="38" cy="39" r="2.3" fill="${color}"/><text x="73" y="25" font-size="13" font-weight="bold" letter-spacing=".6" fill="${color}">${esc(shorten(c.repo.toUpperCase(),24))}</text><text x="286" y="25" font-size="10" letter-spacing="1" fill="#a9b7a6">${esc(shorten(kind,14))}</text><text x="73" y="52" font-size="13" fill="#edf1e9">${esc(message)}</text><path d="M755 14V64" stroke="#35463a"/><text x="778" y="26" font-size="10" fill="#a9b7a6">${esc(day)} UTC</text><text x="778" y="51" font-size="14" font-weight="bold" fill="${color}">${esc(c.sha.slice(0,7))}</text><path d="M918 31H937V50M937 31L918 50" fill="none" stroke="${color}" stroke-width="1.5" stroke-linecap="round"/></g></svg>`;
+}
+
+function timeline(data){
+ const rows=recentRows(data);
+ const safe=s=>esc(shorten(s,180)).replace(/[\[\]`]/g,c=>({"[":"&#91;","]":"&#93;","`":"&#96;"}[c]));
+ return ["<!-- activity:start -->",...rows.map((c,i)=>`<a href="https://github.com/nickzsche/${c.repo}/commit/${c.sha}"><img width="960" src="./assets/profile/commit-${i+1}.svg" alt="${safe(c.repo+": "+c.message+" ("+c.sha.slice(0,7)+")")}"/></a>`),"<!-- activity:end -->"].join("\n\n");
+}
 
 function renderLanguages(repos) {
   const counts = Object.create(null);
@@ -93,5 +114,10 @@ if(!readme.includes('<!-- activity:start -->')||!readme.includes('<!-- activity:
 const next = readme.replace(/<!-- activity:start -->[\s\S]*?<!-- activity:end -->/,()=>timeline(data));
 await writeFile('assets/profile/activity.svg',render(data));
 await writeFile('assets/profile/languages.svg',renderLanguages(repos));
+const rows = recentRows(data);
+for(let i=0;i<6;i++){
+  const placeholder = '<svg xmlns="http://www.w3.org/2000/svg" width="960" height="78"><rect width="960" height="78" rx="10" fill="#101613"/><text x="24" y="44" font-size="14" fill="#a9b7a6">No recent commit in this slot</text></svg>';
+  await writeFile('assets/profile/commit-'+(i+1)+'.svg',rows[i]?renderCommit(rows[i],i):placeholder);
+}
 await writeFile('README.md',next);
 console.log('Updated public repository activity:',repos.reduce((s,r)=>s+r.count,0),'commits');
