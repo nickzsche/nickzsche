@@ -2,7 +2,7 @@ name: Portfolio browser checks
 on:
   push:
     branches: [main]
-    paths: ['docs/**', 'assets/profile/**', 'README.md', 'tests/portfolio.mjs', '.github/workflows/portfolio.yml']
+    paths: ['docs/**', 'assets/profile/**', 'README.md', 'tests/portfolio.mjs', 'scripts/build-offline.mjs', '.github/workflows/portfolio.yml']
   pull_request:
     branches: [main]
 permissions:

@@ -12,8 +12,8 @@ const result = await build({
   bundle:true,format:'iife',platform:'browser',target:'es2020',write:false,minify:true,legalComments:'inline',
 });
 const js=result.outputFiles[0].text.replaceAll('</script','<\\/script');
-const output=html.replace('<link rel="stylesheet" href="./style.css">','<style>'+css+'</style>')
-  .replace('<script type="module" src="./scene.mjs"></script>','<script>'+js+'</script>');
+const output=html.replace('<link rel="stylesheet" href="./style.css">',()=>'<style>'+css+'</style>')
+  .replace('<script type="module" src="./scene.mjs"></script>',()=>'<script>'+js+'</script>');
 await mkdir('offline-preview',{recursive:true});
 await writeFile('offline-preview/ZeroSixLab-Atlas.html',output);
 await writeFile('offline-preview/THREE-LICENSE.txt',await readFile('node_modules/three/LICENSE'));
