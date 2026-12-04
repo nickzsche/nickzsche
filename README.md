@@ -2,7 +2,12 @@
 
 <img width="960" src="./assets/profile/hero.svg" alt="Şahan Hasret — ZeroSixLab. I build systems that ship."/>
 
-[**ZeroSixLab**](https://zerosixlab.com/) · [LinkedIn](https://linkedin.com/in/sahanhasret) · [Udemy](https://www.udemy.com/user/sahanhasret/) · [All repositories](https://github.com/nickzsche?tab=repositories)
+<p align="center">
+<a href="https://zerosixlab.com/"><img width="215" height="42" src="./assets/profile/link-studio.svg" alt="ZEROSIXLAB"/></a>
+<a href="https://linkedin.com/in/sahanhasret"><img width="195" height="42" src="./assets/profile/link-linkedin.svg" alt="LINKEDIN"/></a>
+<a href="https://www.udemy.com/user/sahanhasret/"><img width="175" height="42" src="./assets/profile/link-udemy.svg" alt="UDEMY"/></a>
+<a href="https://github.com/nickzsche?tab=repositories"><img width="253" height="42" src="./assets/profile/link-repos.svg" alt="ALL REPOSITORIES"/></a>
+</p>
 
 **Software engineer · Founder · Open-source builder**
 
@@ -10,7 +15,10 @@ Ankara, Türkiye — AI agents, developer tools, application security & product 
 
 <a href="https://nickzsche.github.io/nickzsche/"><img width="960" src="./assets/profile/portal.svg" alt="Launch the interactive Three.js portfolio"/></a>
 
-[**Launch 3D portfolio ↗**](https://nickzsche.github.io/nickzsche/) · [Source code](./docs)
+<p align="center">
+<a href="https://nickzsche.github.io/nickzsche/"><img width="255" height="42" src="./assets/profile/link-launch.svg" alt="LAUNCH 3D PORTFOLIO"/></a>
+<a href="https://github.com/nickzsche/nickzsche/tree/main/docs"><img width="195" height="42" src="./assets/profile/link-source.svg" alt="SOURCE CODE"/></a>
+</p>
 
 </div>
 
@@ -23,7 +31,10 @@ Ankara, Türkiye — AI agents, developer tools, application security & product 
 <tr><td width="50%"><a href="https://github.com/nickzsche/qrovia"><img src="./assets/profile/qrovia.svg" width="440" alt="QROVIA — Dynamic QR codes. Editable destinations."/></a></td><td width="50%"><a href="https://github.com/nickzsche/billora"><img src="./assets/profile/billora.svg" width="440" alt="BILLORA — Invoicing for independent businesses."/></a></td></tr>
 </table>
 
-[Bukalemun live demo](https://bukalemun.zerosixlab.com/) · [Explore all public repositories](https://github.com/nickzsche?tab=repositories)
+<p align="center">
+<a href="https://bukalemun.zerosixlab.com/"><img width="260" height="42" src="./assets/profile/link-demo.svg" alt="BUKALEMUN LIVE DEMO"/></a>
+<a href="https://github.com/nickzsche?tab=repositories"><img width="253" height="42" src="./assets/profile/link-repos.svg" alt="ALL REPOSITORIES"/></a>
+</p>
 
 ## 02 / Engineering stack
 
@@ -35,7 +46,11 @@ Ankara, Türkiye — AI agents, developer tools, application security & product 
 
 <img width="960" src="./assets/profile/activity.svg" alt="Commit activity for eight selected public projects over the last 12 weeks"/>
 
-<sub>Default-branch commits across the eight featured public repositories, including merges. Not a personal contribution count. [Full GitHub contribution history](https://github.com/nickzsche?tab=overview).</sub>
+<sub>Default-branch commits across the eight featured public repositories, including merges. Not a personal contribution count.</sub>
+
+<p align="center">
+<a href="https://github.com/nickzsche?tab=overview"><img width="310" height="42" src="./assets/profile/link-history.svg" alt="FULL CONTRIBUTION HISTORY"/></a>
+</p>
 
 ### Latest changes
 
