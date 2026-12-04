@@ -8,7 +8,9 @@
 
 Ankara, Türkiye — AI agents, developer tools, application security & product engineering.
 
-<a href="./docs"><img width="960" src="./assets/profile/portal.svg" alt="Explore the interactive Three.js portfolio source"/></a>
+<a href="https://nickzsche.github.io/nickzsche/"><img width="960" src="./assets/profile/portal.svg" alt="Launch the interactive Three.js portfolio"/></a>
+
+[**Launch 3D portfolio ↗**](https://nickzsche.github.io/nickzsche/) · [Source code](./docs)
 
 </div>
 
