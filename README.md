@@ -9,9 +9,7 @@
 <a href="https://github.com/nickzsche?tab=repositories"><img width="253" height="42" src="./assets/profile/link-repos.svg" alt="ALL REPOSITORIES"/></a>
 </p>
 
-**Software engineer · Founder · Open-source builder**
-
-Ankara, Türkiye — AI agents, developer tools, application security & product engineering.
+<img width="960" src="./assets/profile/identity.svg" alt="Software engineer · Founder · Open-source builder. Ankara, Türkiye — AI agents, developer tools, application security &amp; product engineering."/>
 
 <a href="https://nickzsche.github.io/nickzsche/"><img width="960" src="./assets/profile/portal.svg" alt="Launch the interactive Three.js portfolio"/></a>
 
@@ -46,7 +44,7 @@ Ankara, Türkiye — AI agents, developer tools, application security & product 
 
 <img width="960" src="./assets/profile/activity.svg" alt="Commit activity for eight selected public projects over the last 12 weeks"/>
 
-<sub>Default-branch commits across the eight featured public repositories, including merges. Not a personal contribution count.</sub>
+<img width="960" src="./assets/profile/activity-note.svg" alt="Default-branch commits across the eight featured public repositories, including merges. Not a personal contribution count."/>
 
 <p align="center">
 <a href="https://github.com/nickzsche?tab=overview"><img width="310" height="42" src="./assets/profile/link-history.svg" alt="FULL CONTRIBUTION HISTORY"/></a>
@@ -83,8 +81,6 @@ Ankara, Türkiye — AI agents, developer tools, application security & product 
 
 <div align="center">
 
-**Based in Ankara, Türkiye. Building useful technology through ZeroSixLab.**
-
-`ZERO SIX LAB / BUILD · SCALE · SHIP`
+<img width="960" src="./assets/profile/footer.svg" alt="Based in Ankara, Türkiye. Building useful technology through ZeroSixLab. ZERO SIX LAB / BUILD · SCALE · SHIP"/>
 
 </div>
