@@ -43,9 +43,9 @@ Ankara, Türkiye — AI agents, developer tools, application security & product 
 | [qrovia](https://github.com/nickzsche/qrovia) | fix: bundle Inter locally for deterministic builds | [`3ef74dd`](https://github.com/nickzsche/qrovia/commit/3ef74dd2f692ab862aad65eb7d338f6b395c9ce1) |
 | [billora](https://github.com/nickzsche/billora) | fix: bundle local fonts for reliable production builds | [`3d9e578`](https://github.com/nickzsche/billora/commit/3d9e5785c3c94a917ff1526e4d2e0048856d9102) |
 | [engram](https://github.com/nickzsche/engram) | feat: review and validate note backups before merging | [`46926b4`](https://github.com/nickzsche/engram/commit/46926b4ec671a2bb42d6d2ad2cbb781213270dc7) |
+| [qrovia](https://github.com/nickzsche/qrovia) | fix: validate QR preview inputs without corrupting destinations | [`e4c25e8`](https://github.com/nickzsche/qrovia/commit/e4c25e8e3d1c6d0802985f829e72ff6153291a91) |
+| [billora](https://github.com/nickzsche/billora) | fix: make invoice ledger writes atomic and reject invalid expenses | [`a73eb69`](https://github.com/nickzsche/billora/commit/a73eb691cc6d1e30e08c7bdc589002ee94be0432) |
 | [salvo](https://github.com/nickzsche/salvo) | fix: detect missing declared npm package paths | [`f6c6c0f`](https://github.com/nickzsche/salvo/commit/f6c6c0f4249fbeb811a0f0ff7d6635cd9b66ef09) |
-| [bukalemun](https://github.com/nickzsche/bukalemun) | fix: keep distributed CSS reproducible across Git line endings | [`38fe003`](https://github.com/nickzsche/bukalemun/commit/38fe00388837107d1eaf10f241a02729d9afc01b) |
-| [nexus](https://github.com/nickzsche/nexus) | web: NEXUS web sürümü (Vite+React+TS): çekirdek mantık, araçlar, Live/ses, orkestratör, show arayüzü | [`2dd2846`](https://github.com/nickzsche/nexus/commit/2dd28468605de7e3ff354974a63473af036365fb) |
 <!-- activity:end -->
 
 ## 04 / Engineering DNA
