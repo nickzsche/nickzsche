@@ -4,6 +4,8 @@ const canvas = document.querySelector("#scene");
 const status = document.querySelector("#status");
 const selection = document.querySelector("#selection");
 const motion = document.querySelector("#motion");
+const instruction = document.querySelector(".instruction");
+const staticHint = "Open a project below to explore its repository.";
 const cards = [...document.querySelectorAll(".project")];
 const reduce = matchMedia("(prefers-reduced-motion: reduce)");
 async function start(){
@@ -64,7 +66,7 @@ async function start(){
   new ResizeObserver(resize).observe(root);
   new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync();}).observe(root);
   document.addEventListener("visibilitychange",sync);
-  canvas.addEventListener("webglcontextlost",e=>{e.preventDefault();lost=true;if(raf)cancelAnimationFrame(raf);root.classList.remove("ready");motion.hidden=true;cards.forEach(c=>c.querySelector(".focus").hidden=true);status.textContent="STATIC ATLAS / WEBGL LOST";});
-  root.classList.add("ready");status.textContent="3D ATLAS / ONLINE";resize();sync();
+  canvas.addEventListener("webglcontextlost",e=>{e.preventDefault();lost=true;if(raf)cancelAnimationFrame(raf);root.classList.remove("ready");motion.hidden=true;cards.forEach(c=>c.querySelector(".focus").hidden=true);status.textContent="STATIC ATLAS / WEBGL LOST";instruction.textContent=staticHint;});
+  root.classList.add("ready");status.textContent="3D ATLAS / ONLINE";instruction.textContent="Select a project below to focus its orbital node.";resize();sync();
 }
-start().catch(()=>{root.classList.remove("ready");status.textContent="STATIC ATLAS / 3D UNAVAILABLE";motion.hidden=true;cards.forEach(c=>c.querySelector(".focus").hidden=true);});
+start().catch(()=>{root.classList.remove("ready");status.textContent="STATIC ATLAS / 3D UNAVAILABLE";instruction.textContent=staticHint;motion.hidden=true;cards.forEach(c=>c.querySelector(".focus").hidden=true);});

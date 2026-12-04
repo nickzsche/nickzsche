@@ -9,3 +9,7 @@ In this repository, open **Settings → Pages → Deploy from a branch → main 
 ## Local preview
 
 From the repository root, run `python -m http.server 8080 --directory docs`, then visit http://localhost:8080. Network access is needed for the optional Three.js CDN module. Select a project node or use the keyboard-accessible Focus node button; reduced-motion preferences, tab visibility and intersection state pause animation.
+
+## Offline preview artifact
+
+The Portfolio browser checks workflow also builds and validates a single-file HTML preview containing the pinned Three.js renderer. Download `portfolio-offline` from a successful workflow run, extract it, and open `ZeroSixLab-Atlas.html` directly. No server or CDN connection is required for the visualization.

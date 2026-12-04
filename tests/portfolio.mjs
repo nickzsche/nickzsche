@@ -57,6 +57,16 @@ try {
   assert.equal(await mobile.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),true,'mobile horizontal overflow');
   assert.equal(await mobile.locator('.project a').count(),8);
   await mobile.screenshot({path:'test-output/mobile-fallback.png',fullPage:true});
+
+  // The distributable file must work without an HTTP server or internet.
+  const offline = await browser.newPage({viewport:{width:1440,height:1000},reducedMotion:'reduce'});
+  await offline.context().setOffline(true);
+  await offline.goto(new URL('../offline-preview/ZeroSixLab-Atlas.html',import.meta.url).href);
+  await offline.locator('#viewport.ready').waitFor({timeout:30000});
+  await offline.locator('[data-project="7"]').click();
+  assert.match(await offline.locator('#selection').textContent(),/BILLORA \/ NODE 08/);
+  await offline.screenshot({path:'test-output/offline-preview.png'});
+  await offline.close();
   assert.deepEqual(errors,[]);
   console.log('PASS: real Three.js renderer, node selection, reduced motion, pause/resume, mobile fallback and links');
 } finally {
