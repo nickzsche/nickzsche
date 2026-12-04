@@ -22,7 +22,7 @@ Ankara, Türkiye — AI agents, developer tools, application security & product 
 
 </div>
 
-## 01 / Selected systems
+<h2><img width="960" src="./assets/profile/heading-selected-systems.svg" alt="01 / Selected systems"/></h2>
 
 <table>
 <tr><td width="50%"><a href="https://github.com/nickzsche/bukalemun"><img src="./assets/profile/bukalemun.svg" width="440" alt="BUKALEMUN — One toolkit. Fifty visual worlds."/></a></td><td width="50%"><a href="https://github.com/nickzsche/salvo"><img src="./assets/profile/salvo.svg" width="440" alt="SALVO — Ship the package you actually built."/></a></td></tr>
@@ -36,13 +36,13 @@ Ankara, Türkiye — AI agents, developer tools, application security & product 
 <a href="https://github.com/nickzsche?tab=repositories"><img width="253" height="42" src="./assets/profile/link-repos.svg" alt="ALL REPOSITORIES"/></a>
 </p>
 
-## 02 / Engineering stack
+<h2><img width="960" src="./assets/profile/heading-engineering-stack.svg" alt="02 / Engineering stack"/></h2>
 
 <img width="960" src="./assets/profile/stack.svg" alt="TypeScript, JavaScript, Go, Python, React, Next.js, Node.js, Electron, Docker, Linux, PostgreSQL and SQLite"/>
 
 <img width="960" src="./assets/profile/languages.svg" alt="Actual programming language byte distribution across the eight featured public repositories"/>
 
-## 03 / Engineering activity
+<h2><img width="960" src="./assets/profile/heading-engineering-activity.svg" alt="03 / Engineering activity"/></h2>
 
 <img width="960" src="./assets/profile/activity.svg" alt="Commit activity for eight selected public projects over the last 12 weeks"/>
 
@@ -52,7 +52,7 @@ Ankara, Türkiye — AI agents, developer tools, application security & product 
 <a href="https://github.com/nickzsche?tab=overview"><img width="310" height="42" src="./assets/profile/link-history.svg" alt="FULL CONTRIBUTION HISTORY"/></a>
 </p>
 
-### Latest changes
+<h3><img width="960" src="./assets/profile/heading-latest-changes.svg" alt="Latest changes"/></h3>
 
 <!-- activity:start -->
 
@@ -70,11 +70,11 @@ Ankara, Türkiye — AI agents, developer tools, application security & product 
 
 <!-- activity:end -->
 
-## 04 / Engineering DNA
+<h2><img width="960" src="./assets/profile/heading-engineering-dna.svg" alt="04 / Engineering DNA"/></h2>
 
 <img width="960" src="./assets/profile/dna.svg" alt="Intelligent systems, reliable systems and useful products"/>
 
-## 05 / Connect
+<h2><img width="960" src="./assets/profile/heading-connect.svg" alt="05 / Connect"/></h2>
 
 <table>
 <tr><td width="50%"><a href="https://zerosixlab.com/"><img width="460" src="./assets/profile/contact-zerosixlab.svg" alt="ZEROSIXLAB — PRODUCTS / STUDIO"/></a></td><td width="50%"><a href="https://linkedin.com/in/sahanhasret"><img width="460" src="./assets/profile/contact-linkedin.svg" alt="LINKEDIN — PROFESSIONAL NETWORK"/></a></td></tr>
