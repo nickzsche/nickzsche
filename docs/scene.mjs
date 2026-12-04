@@ -22,16 +22,16 @@ async function start(){
   const scene = new T.Scene();
   const camera = new T.PerspectiveCamera(43,1,.1,100);
   camera.position.set(0,1.6,10.4); camera.lookAt(0,0,0);
-  scene.add(new T.HemisphereLight(0xe6ffcf,0x142517,2.1));
-  const key = new T.DirectionalLight(0xc4ff64,3);key.position.set(4,6,5);scene.add(key);
+  scene.add(new T.HemisphereLight(0xffe1bd,0x2a140c,2.1));
+  const key = new T.DirectionalLight(0xf0a15c,3);key.position.set(4,6,5);scene.add(key);
   const rig = new T.Group();scene.add(rig);
-  const core = new T.Mesh(new T.IcosahedronGeometry(1.18,1),new T.MeshStandardMaterial({color:0x243d21,metalness:.62,roughness:.3,emissive:0x243b12,emissiveIntensity:.65,flatShading:true}));
+  const core = new T.Mesh(new T.IcosahedronGeometry(1.18,1),new T.MeshStandardMaterial({color:0x75401e,metalness:.62,roughness:.3,emissive:0x582808,emissiveIntensity:.65,flatShading:true}));
   rig.add(core);
-  core.add(new T.LineSegments(new T.EdgesGeometry(core.geometry),new T.LineBasicMaterial({color:0xc4ff64,transparent:true,opacity:.75})));
+  core.add(new T.LineSegments(new T.EdgesGeometry(core.geometry),new T.LineBasicMaterial({color:0xb6d976,transparent:true,opacity:.75})));
   for(let i=0;i<3;i++){
     const pts=[];const radius=2.1+i*.46;
     for(let j=0;j<=120;j++){const a=j/120*Math.PI*2;pts.push(new T.Vector3(Math.cos(a)*radius,0,Math.sin(a)*radius));}
-    const orbit=new T.Line(new T.BufferGeometry().setFromPoints(pts),new T.LineBasicMaterial({color:0x99b77b,transparent:true,opacity:.35}));
+    const orbit=new T.Line(new T.BufferGeometry().setFromPoints(pts),new T.LineBasicMaterial({color:0xc68850,transparent:true,opacity:.35}));
     orbit.rotation.x=.15+i*.67;orbit.rotation.z=.35+i*.7;rig.add(orbit);
   }
   const nodes=[];
@@ -51,7 +51,7 @@ async function start(){
     positions.push(Math.cos(a)*r,Math.sin(i*1.62)*3.4,Math.sin(a)*r);
   }
   const dust=new T.BufferGeometry();dust.setAttribute("position",new T.Float32BufferAttribute(positions,3));
-  scene.add(new T.Points(dust,new T.PointsMaterial({color:0x91ad83,size:.023,transparent:true,opacity:.65})));
+  scene.add(new T.Points(dust,new T.PointsMaterial({color:0xc69e78,size:.023,transparent:true,opacity:.65})));
   let paused=reduce.matches,active=-1,visible=true,raf=0,last=0,lost=false;
   const pointer=new T.Vector2(),ray=new T.Raycaster();
   function resize(){const w=root.clientWidth,h=root.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);camera.aspect=w/h;camera.fov=w/h<1?52:43;camera.updateProjectionMatrix();draw();}
