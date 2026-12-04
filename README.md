@@ -1,89 +1,45 @@
+# Şahan Hasret
 
+**Software developer · Founder of ZeroSixLab · Open-source builder**
 
-# 👋 Merhaba, Ben Şahan Hasret
+I build software products and developer tools across AI, application security, self-hosted infrastructure, and web development. Based in Ankara, Türkiye.
 
-**Senior Yazılım Geliştirici & Udemy Eğitmeni** | Ankara, Türkiye 🇹🇷
+[ZeroSixLab](https://zerosixlab.com/) · [LinkedIn](https://linkedin.com/in/sahanhasret) · [Udemy](https://www.udemy.com/user/sahan-hasret/)
 
----
+## Featured projects
 
-## 🎓 Eğitim Profili
+| Project | What it does |
+| --- | --- |
+| [Bukalemun](https://github.com/nickzsche/bukalemun) | Dependency-free CSS and JavaScript UI framework with 50 visual skins. [Live examples](https://nickzsche.github.io/bukalemun/). |
+| [Salvo](https://github.com/nickzsche/salvo) | Pre-publish verification of npm tarball contents, entry points and build output. |
+| [AI Pacino](https://github.com/nickzsche/Ai-Pacino) | Streaming terminal AI coding companion with local session history. |
+| [NEXUS](https://github.com/nickzsche/nexus) | Real-time voice AI desktop assistant with configurable agent personalities. |
+| [Umay](https://github.com/nickzsche/Umay) | Local-first AI-assisted notes and project context. |
+| [Engram](https://github.com/nickzsche/engram) | Local-first knowledge workspace with backlinks and offline editing. |
 
-Binlerce öğrenciye yazılım ve siber güvenlik eğitimi veriyorum. Gerçek dünya projeleriyle pratik beceriler kazandırmak odaklı çalışıyorum.
+## More public projects
 
-| 📚 Kurslarım | ⭐ Değerlendirme | 👥 Öğrenci |
-|:---:|:---:|:---:|
-| 5+ kurs | 4.7/5 | 13.000+ |
+- [Qrovia](https://github.com/nickzsche/qrovia) — dynamic QR code management.
+- [Billora](https://github.com/nickzsche/billora) — invoicing and small-business finance.
+- [Drawsite](https://github.com/nickzsche/drawsite) — hand-drawn web interface experiment.
 
-**Popüler Kurslarım:**
-- [Python Sıfırdan Programlama](https://www.udemy.com/course/python-basics/) - 5.200+ öğrenci
-- [Web Geliştirme Bootcamp](https://www.udemy.com/course/web-development/) - 3.800+ öğrenci
-- [Siber Güvenlik Temelleri](https://www.udemy.com/course/cyber-security/) - 2.100+ öğrenci
+[All public repositories](https://github.com/nickzsche?tab=repositories)
 
----
+## Engineering interests
 
-## 💼 Deneyim
+- AI agents, orchestration and developer workflows
+- Application security and reliable software delivery
+- Local-first applications and self-hosted infrastructure
+- Design systems and reusable product foundations
 
-- **Proje Yöneticisi** @ [Düzen Soft](https://www.durensoft.com) (2021 - Günümüz)
-- **Kurucu** @ [Agartha Topluluğu](https://agartha.io) (13.000+ üye)
-- **Eğitmen** @ [Udemy](https://www.udemy.com/user/shahanhasret/) (2019 - Günümüz)
+**Tools:** TypeScript, JavaScript, Go, Python, React, Next.js, Node.js, Electron, Docker, Linux, PostgreSQL and SQLite.
 
----
+## Work with ZeroSixLab
 
-## 🛠️ Teknik Yetkinlikler
-
-### Diller & Frameworks
-<div align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" height="28"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" height="28"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" height="28"/>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white" height="28"/>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white" height="28"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" height="28"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" height="28"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" height="28"/>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white" height="28"/>
-</div>
-
-### Araçlar & Teknolojiler
-<div align="left">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" height="28"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" height="28"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" height="28"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" height="28"/>
-  <img src="https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazonaws&logoColor=white" height="28"/>
-</div>
+Interested in collaborating, reporting a bug, or discussing a software project? Open an issue in the relevant public repository or visit [zerosixlab.com](https://zerosixlab.com/).
 
 ---
 
-## Açık kaynak projeler
+### Türkçe
 
-- [Bukalemun](https://github.com/nickzsche/bukalemun) — Tek CSS ve JavaScript paketiyle 50 görsel tema. [Canlı örnekler](https://nickzsche.github.io/bukalemun/).
-- [Salvo](https://github.com/nickzsche/salvo) — npm paketini yayımlamadan önce tarball içeriğini, giriş noktalarını ve derleme çıktısını denetler.
-
-[GitHub'daki herkese açık repolar](https://github.com/nickzsche?tab=repositories)
-
----
-
-## 🏆 Başarılar
-
-- 🥇 **13.000+** mutlu öğrenci
-- ⭐ **4.7** ortalama kurs değerlendirmesi
-- 💻 **10+ yıl** profesyonel yazılım deneyimi
-- 🛡️ **Agartha** kurucusu (Türkiye'nin büyük yazılım & siber güvenlik topluluklarından)
-- 👥 **41+** GitHub takipçisi
-
----
-
-## 📫 İletişim
-
-| Platform | Link |
-|:---|:---|
-| 🎓 **Udemy** | [Profili Görüntüle](https://www.udemy.com/user/shahanhasret/) |
-| 💼 **LinkedIn** | [/in/sahanhasret](https://linkedin.com/in/sahanhasret) |
-| 🐦 **Twitter** | [@iamagartha](https://twitter.com/iamagartha) |
-| 📧 **Email** | [info@sahanhasret.com.tr](mailto:info@sahanhasret.com.tr) |
-| 🌐 **Website** | [sahanhasret.com.tr](https://sahanhasret.com.tr) |
-
----
-
-> *"Kod yazmak bir sanat, öğretmek ise o sanatı paylaşmaktır."*
+Ankara merkezli yazılım geliştiricisi ve ZeroSixLab kurucusuyum. Yapay zekâ, siber güvenlik, geliştirici araçları ve açık kaynak yazılımlar geliştiriyorum. Projelerimi yukarıdaki bağlantılardan inceleyebilirsiniz.
