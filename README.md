@@ -55,24 +55,12 @@ Binlerce öğrenciye yazılım ve siber güvenlik eğitimi veriyorum. Gerçek d�
 
 ---
 
-## 📊 GitHub Özeti
+## Açık kaynak projeler
 
-| Stat | Değer |
-|:---|:---:|
-| **Toplam Repolar** | 4 |
-| **Gitter** | 40 |
-| **Takipçi** | 41 |
+- [Bukalemun](https://github.com/nickzsche/bukalemun) — Tek CSS ve JavaScript paketiyle 50 görsel tema. [Canlı örnekler](https://nickzsche.github.io/bukalemun/).
+- [Salvo](https://github.com/nickzsche/salvo) — npm paketini yayımlamadan önce tarball içeriğini, giriş noktalarını ve derleme çıktısını denetler.
 
----
-
-## 📦 Repolarım
-
-| Repo | Açıklama | Yıldız |
-|:---|:---|:---:|
-| [Ai-Pacino](https://github.com/nickzsche/Ai-Pacino) | Multi-agent cybersecurity AI | ⭐ 1 |
-| [aegis-owasp](https://github.com/nickzsche/aegis-owasp) | OWASP security toolkit | ⭐ 0 |
-| [webterminal-pro](https://github.com/nickzsche/webterminal-pro) | Browser tabanlı SSH terminal | ⭐ 0 |
-| [nickzsche](https://github.com/nickzsche/nickzsche) | Kişisel profil repom | ⭐ 0 |
+[GitHub'daki herkese açık repolar](https://github.com/nickzsche?tab=repositories)
 
 ---
 
