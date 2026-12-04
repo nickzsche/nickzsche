@@ -31,7 +31,7 @@ jobs:
       - name: Publish refreshed public data
         shell: bash
         run: |
-          git add README.md assets/profile/activity.svg
+          git add README.md assets/profile/activity.svg assets/profile/languages.svg
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

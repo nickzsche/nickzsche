@@ -23,6 +23,34 @@ function timeline(data){
  return ["<!-- activity:start -->","| Project | Recent change | Commit |","| :--- | :--- | :--- |",...rows.map(c=>`| [${c.repo}](https://github.com/nickzsche/${c.repo}) | ${safe(c.message.slice(0,100))} | [\`${c.sha.slice(0,7)}\`](https://github.com/nickzsche/${c.repo}/commit/${c.sha}) |`),"<!-- activity:end -->"].join("\n");
 }
 
+
+function renderLanguages(repos) {
+  const counts = Object.create(null);
+  for (const repo of repos) {
+    for (const [name, bytes] of Object.entries(repo.languages)) {
+      if (typeof bytes !== 'number' || !Number.isFinite(bytes) || bytes < 0) throw new Error('Invalid language byte count');
+      counts[name] = (counts[name] || 0) + bytes;
+    }
+  }
+  const ranked = Object.entries(counts).filter(([, bytes]) => bytes > 0).sort((a,b) => b[1]-a[1] || a[0].localeCompare(b[0]));
+  const total = ranked.reduce((sum, [, bytes]) => sum + bytes, 0);
+  if (!total) throw new Error('No public language statistics');
+  const items = ranked.slice(0,7);
+  if (ranked.length > 7) items.push(['Other',ranked.slice(7).reduce((sum, [, bytes]) => sum + bytes, 0)]);
+  const colors = ['#c4ff64','#8bbf61','#64d5ed','#a79aff','#ffc469','#f5a3ce','#7da5a0','#6a756c'];
+  let x=24;
+  const segments=items.map(([name,bytes],i)=>{
+    const width=912*bytes/total;
+    const v=`<rect x="${x}" y="48" width="${width}" height="16" fill="${colors[i]}"><title>${esc(name)}: ${(bytes/total*100).toFixed(1)}%</title></rect>`;
+    x+=width;return v;
+  }).join('');
+  const legend=items.map(([name,bytes],i)=>{
+    const gx=24+(i%4)*232,gy=90+Math.floor(i/4)*31;
+    return `<g transform="translate(${gx} ${gy})"><circle cx="5" cy="-4" r="5" fill="${colors[i]}"/><text x="18" y="0" font-size="12" fill="#d8e2d3">${esc(name.slice(0,20))}</text><text x="218" y="0" font-size="12" text-anchor="end" fill="#f1f5ec">${(bytes/total*100).toFixed(1)}%</text></g>`;
+  }).join('');
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="960" height="164" viewBox="0 0 960 164"><defs><clipPath id="bar"><rect x="24" y="48" width="912" height="16" rx="5"/></clipPath></defs><rect x="1" y="1" width="958" height="162" rx="12" fill="#101613" stroke="#3d4a40"/><g font-family="monospace"><text x="24" y="29" font-size="12" fill="#c4ff64" letter-spacing="1.3">CODE COMPOSITION / GITHUB LINGUIST</text><text x="936" y="29" font-size="11" text-anchor="end" fill="#a9b7a6">8 PUBLIC PROJECTS</text><g clip-path="url(#bar)">${segments}</g>${legend}<text x="24" y="148" font-size="10" fill="#a9b7a6">SHARE OF LANGUAGE BYTES · NOT SKILL PROFICIENCY</text></g></svg>`;
+}
+
 const api = async path => {
   const token = process.env.GITHUB_TOKEN;
   const response = await fetch('https://api.github.com' + path, {
@@ -56,12 +84,14 @@ const repos = await Promise.all(names.map(async name => {
     if(commits.length<100) break;
     if(page===100) throw new Error('Commit limit exceeded: ' + name);
   }
-  return {name,count,days,recent};
+  const languages = await api(path + '/languages');
+  return {name,count,days,recent,languages};
 }));
 const data = {end,repos};
 const readme = await readFile('README.md','utf8');
 if(!readme.includes('<!-- activity:start -->')||!readme.includes('<!-- activity:end -->')) throw new Error('Missing timeline markers');
 const next = readme.replace(/<!-- activity:start -->[\s\S]*?<!-- activity:end -->/,()=>timeline(data));
 await writeFile('assets/profile/activity.svg',render(data));
+await writeFile('assets/profile/languages.svg',renderLanguages(repos));
 await writeFile('README.md',next);
 console.log('Updated public repository activity:',repos.reduce((s,r)=>s+r.count,0),'commits');

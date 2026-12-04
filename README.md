@@ -29,6 +29,8 @@ Ankara, Türkiye — AI agents, developer tools, application security & product 
 
 <img width="960" src="./assets/profile/stack.svg" alt="TypeScript, JavaScript, Go, Python, React, Next.js, Node.js, Electron, Docker, Linux, PostgreSQL and SQLite"/>
 
+<img width="960" src="./assets/profile/languages.svg" alt="Actual programming language byte distribution across the eight featured public repositories"/>
+
 ## 03 / Engineering activity
 
 <img width="960" src="./assets/profile/activity.svg" alt="Commit activity for eight selected public projects over the last 12 weeks"/>
