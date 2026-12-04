@@ -1,45 +1,57 @@
-# Şahan Hasret
+<div align="center">
 
-**Software developer · Founder of ZeroSixLab · Open-source builder**
+<img src="./assets/profile/hero.svg" width="900" alt="Şahan Hasret — ZeroSixLab. Build systems. Ship products." />
 
-I build software products and developer tools across AI, application security, self-hosted infrastructure, and web development. Based in Ankara, Türkiye.
+<a href="https://zerosixlab.com/"><img alt="ZEROSIXLAB" src="https://img.shields.io/badge/ZEROSIXLAB-087f75?style=for-the-badge" /></a> <a href="https://linkedin.com/in/sahanhasret"><img alt="LINKEDIN" src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge" /></a> <a href="https://www.udemy.com/user/shahanhasret/"><img alt="UDEMY" src="https://img.shields.io/badge/UDEMY-A435F0?style=for-the-badge" /></a> <a href="https://github.com/nickzsche?tab=repositories"><img alt="REPOSITORIES" src="https://img.shields.io/badge/REPOSITORIES-21262D?style=for-the-badge" /></a>
 
-[ZeroSixLab](https://zerosixlab.com/) · [LinkedIn](https://linkedin.com/in/sahanhasret) · [Udemy](https://www.udemy.com/user/sahan-hasret/)
+**I build developer tools, AI systems and software products.**
 
-## Featured projects
+Ankara, Türkiye · Open-source builder · Founder of ZeroSixLab
 
-| Project | What it does |
-| --- | --- |
-| [Bukalemun](https://github.com/nickzsche/bukalemun) | Dependency-free CSS and JavaScript UI framework with 50 visual skins. [Live examples](https://nickzsche.github.io/bukalemun/). |
-| [Salvo](https://github.com/nickzsche/salvo) | Pre-publish verification of npm tarball contents, entry points and build output. |
-| [AI Pacino](https://github.com/nickzsche/Ai-Pacino) | Streaming terminal AI coding companion with local session history. |
-| [NEXUS](https://github.com/nickzsche/nexus) | Real-time voice AI desktop assistant with configurable agent personalities. |
-| [Umay](https://github.com/nickzsche/Umay) | Local-first AI-assisted notes and project context. |
-| [Engram](https://github.com/nickzsche/engram) | Local-first knowledge workspace with backlinks and offline editing. |
+</div>
 
-## More public projects
+## ◈ Selected engineering projects
 
-- [Qrovia](https://github.com/nickzsche/qrovia) — dynamic QR code management.
-- [Billora](https://github.com/nickzsche/billora) — invoicing and small-business finance.
-- [Drawsite](https://github.com/nickzsche/drawsite) — hand-drawn web interface experiment.
+<table>
+<tr><td width="50%"><a href="https://github.com/nickzsche/bukalemun"><img width="420" src="./assets/profile/bukalemun.svg" alt="BUKALEMUN — 50 skins. Zero dependencies." /></a></td><td width="50%"><a href="https://github.com/nickzsche/salvo"><img width="420" src="./assets/profile/salvo.svg" alt="SALVO — Verify packages before publishing." /></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/nickzsche/Ai-Pacino"><img width="420" src="./assets/profile/ai-pacino.svg" alt="AI PACINO — Streaming terminal coding companion." /></a></td><td width="50%"><a href="https://github.com/nickzsche/nexus"><img width="420" src="./assets/profile/nexus.svg" alt="NEXUS — Real-time desktop AI assistant." /></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/nickzsche/Umay"><img width="420" src="./assets/profile/umay.svg" alt="UMAY — Notes and project context." /></a></td><td width="50%"><a href="https://github.com/nickzsche/engram"><img width="420" src="./assets/profile/engram.svg" alt="ENGRAM — Offline-first knowledge workspace." /></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/nickzsche/qrovia"><img width="420" src="./assets/profile/qrovia.svg" alt="QROVIA — Dynamic QR code management." /></a></td><td width="50%"><a href="https://github.com/nickzsche/billora"><img width="420" src="./assets/profile/billora.svg" alt="BILLORA — Invoicing and small-business finance." /></a></td></tr>
+</table>
 
-[All public repositories](https://github.com/nickzsche?tab=repositories)
+[Explore all public repositories →](https://github.com/nickzsche?tab=repositories) · [Bukalemun live demo →](https://bukalemun.zerosixlab.com/)
 
-## Engineering interests
+## ◈ Engineering toolkit
 
-- AI agents, orchestration and developer workflows
-- Application security and reliable software delivery
-- Local-first applications and self-hosted infrastructure
-- Design systems and reusable product foundations
+<p align="center">
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-182534?style=for-the-badge" />
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-182534?style=for-the-badge" />
+<img alt="Go" src="https://img.shields.io/badge/Go-182534?style=for-the-badge" />
+<img alt="Python" src="https://img.shields.io/badge/Python-182534?style=for-the-badge" />
+<img alt="React" src="https://img.shields.io/badge/React-182534?style=for-the-badge" />
+<img alt="Next.js" src="https://img.shields.io/badge/Next.js-182534?style=for-the-badge" />
+<img alt="Node.js" src="https://img.shields.io/badge/Node.js-182534?style=for-the-badge" />
+<img alt="Electron" src="https://img.shields.io/badge/Electron-182534?style=for-the-badge" />
+<img alt="Docker" src="https://img.shields.io/badge/Docker-182534?style=for-the-badge" />
+<img alt="Linux" src="https://img.shields.io/badge/Linux-182534?style=for-the-badge" />
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-182534?style=for-the-badge" />
+<img alt="SQLite" src="https://img.shields.io/badge/SQLite-182534?style=for-the-badge" />
+</p>
 
-**Tools:** TypeScript, JavaScript, Go, Python, React, Next.js, Node.js, Electron, Docker, Linux, PostgreSQL and SQLite.
+| Focus | What I build |
+| :--- | :--- |
+| **AI & agents** | Agent orchestration, coding workflows and personal assistants |
+| **Security & infrastructure** | Reliable delivery, self-hosted tools and application security |
+| **Product engineering** | Local-first apps, design systems and business software |
 
-## Work with ZeroSixLab
+## ◈ Let's build something
 
-Interested in collaborating, reporting a bug, or discussing a software project? Open an issue in the relevant public repository or visit [zerosixlab.com](https://zerosixlab.com/).
+For collaboration, product development or open-source contributions, visit [ZeroSixLab](https://zerosixlab.com/) or open an issue in the relevant repository.
 
----
+**Türkçe:** Ankara merkezli yazılım geliştiricisi ve ZeroSixLab kurucusuyum. Yapay zekâ, siber güvenlik, geliştirici araçları ve açık kaynak ürünler geliştiriyorum.
 
-### Türkçe
+<div align="center">
 
-Ankara merkezli yazılım geliştiricisi ve ZeroSixLab kurucusuyum. Yapay zekâ, siber güvenlik, geliştirici araçları ve açık kaynak yazılımlar geliştiriyorum. Projelerimi yukarıdaki bağlantılardan inceleyebilirsiniz.
+`ZERO SIX LAB / BUILD · SCALE · SHIP`
+
+</div>
