@@ -29,21 +29,39 @@ Ankara, Türkiye — AI agents, developer tools, application security & product 
 
 <img width="960" src="./assets/profile/stack.svg" alt="TypeScript, JavaScript, Go, Python, React, Next.js, Node.js, Electron, Docker, Linux, PostgreSQL and SQLite"/>
 
-## 03 / What I build
+## 03 / Engineering activity
 
-**Intelligent systems** — agent orchestration, AI-assisted coding and personal assistants.
+<img width="960" src="./assets/profile/activity.svg" alt="Commit activity for eight selected public projects over the last 12 weeks"/>
 
-**Reliable systems** — application security, release engineering and self-hosted infrastructure.
+<sub>Default-branch commits across the eight featured public repositories, including merges. Not a personal contribution count. [Full GitHub contribution history](https://github.com/nickzsche?tab=overview).</sub>
 
-**Useful products** — design systems, local-first knowledge tools and business applications.
+### Latest changes
 
-## 04 / Connect
+<!-- activity:start -->
+| Project | Recent change | Commit |
+| :--- | :--- | :--- |
+| [qrovia](https://github.com/nickzsche/qrovia) | fix: bundle Inter locally for deterministic builds | [`3ef74dd`](https://github.com/nickzsche/qrovia/commit/3ef74dd2f692ab862aad65eb7d338f6b395c9ce1) |
+| [billora](https://github.com/nickzsche/billora) | fix: bundle local fonts for reliable production builds | [`3d9e578`](https://github.com/nickzsche/billora/commit/3d9e5785c3c94a917ff1526e4d2e0048856d9102) |
+| [engram](https://github.com/nickzsche/engram) | feat: review and validate note backups before merging | [`46926b4`](https://github.com/nickzsche/engram/commit/46926b4ec671a2bb42d6d2ad2cbb781213270dc7) |
+| [salvo](https://github.com/nickzsche/salvo) | fix: detect missing declared npm package paths | [`f6c6c0f`](https://github.com/nickzsche/salvo/commit/f6c6c0f4249fbeb811a0f0ff7d6635cd9b66ef09) |
+| [bukalemun](https://github.com/nickzsche/bukalemun) | fix: keep distributed CSS reproducible across Git line endings | [`38fe003`](https://github.com/nickzsche/bukalemun/commit/38fe00388837107d1eaf10f241a02729d9afc01b) |
+| [nexus](https://github.com/nickzsche/nexus) | web: NEXUS web sürümü (Vite+React+TS): çekirdek mantık, araçlar, Live/ses, orkestratör, show arayüzü | [`2dd2846`](https://github.com/nickzsche/nexus/commit/2dd28468605de7e3ff354974a63473af036365fb) |
+<!-- activity:end -->
 
-I build products through [ZeroSixLab](https://zerosixlab.com/). For open-source collaboration, open an issue in the relevant repository.
+## 04 / Engineering DNA
 
-**Türkçe:** Ankara merkezli yazılım geliştiricisi ve ZeroSixLab kurucusuyum. Yapay zekâ, geliştirici araçları, siber güvenlik ve açık kaynak ürünler geliştiriyorum.
+<img width="960" src="./assets/profile/dna.svg" alt="Intelligent systems, reliable systems and useful products"/>
+
+## 05 / Connect
+
+<table>
+<tr><td width="50%"><a href="https://zerosixlab.com/"><img width="460" src="./assets/profile/contact-zerosixlab.svg" alt="ZEROSIXLAB — PRODUCTS / STUDIO"/></a></td><td width="50%"><a href="https://linkedin.com/in/sahanhasret"><img width="460" src="./assets/profile/contact-linkedin.svg" alt="LINKEDIN — PROFESSIONAL NETWORK"/></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/nickzsche"><img width="460" src="./assets/profile/contact-github.svg" alt="GITHUB — OPEN SOURCE / CODE"/></a></td><td width="50%"><a href="https://www.udemy.com/user/sahanhasret/"><img width="460" src="./assets/profile/contact-udemy.svg" alt="UDEMY — LEARN / COURSES"/></a></td></tr>
+</table>
 
 <div align="center">
+
+**Based in Ankara, Türkiye. Building useful technology through ZeroSixLab.**
 
 `ZERO SIX LAB / BUILD · SCALE · SHIP`
 

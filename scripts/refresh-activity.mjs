@@ -1,0 +1,67 @@
+import { readFile, writeFile } from 'node:fs/promises';
+
+const names = ["bukalemun","salvo","Ai-Pacino","nexus","Umay","engram","qrovia","billora"];
+const owner = 'nickzsche';
+const esc = s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[c]));
+function render(data){
+ const day=86400000,end=Date.parse(data.end+"T00:00:00Z"),start=end-83*day, totals={};
+ for(const r of data.repos)for(const [d,n] of Object.entries(r.days))totals[d]=(totals[d]||0)+n;
+ const dates=Array.from({length:84},(_,i)=>new Date(start+i*day).toISOString().slice(0,10));
+ const total=dates.reduce((s,d)=>s+(totals[d]||0),0),active=dates.filter(d=>totals[d]).length,peak=Math.max(1,...dates.map(d=>totals[d]||0));
+ const color=n=>!n?"#202a23":n<=2?"#34583a":n<=5?"#568044":n<=12?"#86b94c":"#c4ff64";
+ const ranked=[...data.repos].sort((a,b)=>b.count-a.count||a.name.localeCompare(b.name));
+ const max=Math.max(1,...ranked.map(r=>r.count));
+ const grid=dates.map((d,i)=>`<rect x="${37+Math.floor(i/7)*29}" y="${180+i%7*24}" width="22" height="19" rx="3" fill="${color(totals[d]||0)}"><title>${d}: ${totals[d]||0} commits</title></rect>`).join("");
+ const bars=ranked.map((r,i)=>`<text x="465" y="${165+i*30}" fill="#d8e2d3" font-size="13">${esc(r.name)}</text><rect x="603" y="${153+i*30}" width="271" height="13" rx="4" fill="#202a23"/><rect x="603" y="${153+i*30}" width="${271*r.count/max}" height="13" rx="4" fill="${i<3?"#c4ff64":"#80a45e"}"/><text x="923" y="${165+i*30}" text-anchor="end" fill="#f1f5ec" font-size="13">${r.count}</text>`).join("");
+ const metrics=[[total,"COMMITS"],[data.repos.length,"PUBLIC REPOS"],[active,"ACTIVE DAYS"],[Math.max(0,...Object.values(totals)),"PEAK / DAY"]].map(([v,l],i)=>`<g transform="translate(${20+232*i} 20)"><rect width="224" height="88" rx="9" fill="#17221a" stroke="#35463a"/><text x="16" y="23" font-size="11" fill="#a9b7a6" letter-spacing="1">${l}</text><text x="16" y="66" font-size="37" font-weight="bold" fill="${i===0?"#c4ff64":"#f0f5ed"}">${v}</text><path d="M192 62H208M200 54V70" stroke="#5a764b" stroke-width="1.5"/></g>`).join("");
+ const months=[];let last="";for(let w=0;w<12;w++){const label=new Date(start+w*7*day).toISOString().slice(0,7);if(label!==last){months.push(`<text x="${37+w*29}" y="169" fill="#a9b7a6" font-size="10">${["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][Number(label.slice(5))-1]}</text>`);last=label}}
+ return `<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460"><rect x="1" y="1" width="958" height="458" rx="13" fill="#101613" stroke="#3d4a40"/><g font-family="monospace">${metrics}<path d="M20 124H940M434 140V407M20 419H940" stroke="#35463a"/><text x="35" y="148" font-size="12" fill="#c4ff64" letter-spacing="1.3">12-WEEK COMMIT HEATMAP</text>${months.join("")}${grid}<text x="37" y="367" font-size="10" fill="#a9b7a6">LESS</text>${[0,1,3,8,15].map((v,i)=>`<rect x="${80+i*25}" y="355" width="18" height="14" rx="2" fill="${color(v)}"/>`).join("")}<text x="213" y="367" font-size="10" fill="#a9b7a6">MORE</text><text x="465" y="140" font-size="12" fill="#c4ff64" letter-spacing="1.3">COMMITS / PROJECT</text>${bars}<text x="25" y="444" font-size="11" fill="#a9b7a6">${dates[0]} — ${data.end} UTC · DEFAULT BRANCHES · MERGES INCLUDED</text><text x="935" y="444" font-size="11" fill="#c4ff64" text-anchor="end">PUBLIC DATA / GITHUB</text></g></svg>`;
+}
+function timeline(data){
+ const rows=data.repos.flatMap(r=>r.recent.map(c=>({...c,repo:r.name}))).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,6);
+ const safe=s=>esc(s).replace(/\|/g,"&#124;").replace(/[\r\n]/g," ").replace(/`/g,"&#96;").replace(/\[/g,"&#91;").replace(/\]/g,"&#93;");
+ return ["<!-- activity:start -->","| Project | Recent change | Commit |","| :--- | :--- | :--- |",...rows.map(c=>`| [${c.repo}](https://github.com/nickzsche/${c.repo}) | ${safe(c.message.slice(0,100))} | [\`${c.sha.slice(0,7)}\`](https://github.com/nickzsche/${c.repo}/commit/${c.sha}) |`),"<!-- activity:end -->"].join("\n");
+}
+
+const api = async path => {
+  const token = process.env.GITHUB_TOKEN;
+  const response = await fetch('https://api.github.com' + path, {
+    headers: { Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', ...(token ? { Authorization: 'Bearer ' + token } : {}) },
+  });
+  if (!response.ok) throw new Error(path + ': HTTP ' + response.status);
+  return response.json();
+};
+
+const end = new Date().toISOString().slice(0,10);
+const since = new Date(Date.parse(end+'T00:00:00Z') - 83*86400000).toISOString();
+const repos = await Promise.all(names.map(async name => {
+  const path = '/repos/' + owner + '/' + name;
+  const meta = await api(path);
+  if (meta.private || meta.visibility !== 'public') throw new Error('Non-public repo: ' + name);
+  const days = Object.create(null), recent = [];
+  let count = 0;
+  const seen = new Set();
+  for(let page=1;page<=100;page++){
+    const commits = await api(path + '/commits?sha=' + encodeURIComponent(meta.default_branch) + '&since=' + encodeURIComponent(since) + '&per_page=100&page=' + page);
+    for(const c of commits){
+      if(seen.has(c.sha)) continue;
+      seen.add(c.sha);
+      const date=c.commit.committer.date;
+      const d=date.slice(0,10);
+      if(d<since.slice(0,10)||d>end) continue;
+      count++;
+      days[d]=(days[d]||0)+1;
+      if(c.parents.length<=1 && recent.length<8) recent.push({sha:c.sha,date,message:c.commit.message.split('\n')[0]});
+    }
+    if(commits.length<100) break;
+    if(page===100) throw new Error('Commit limit exceeded: ' + name);
+  }
+  return {name,count,days,recent};
+}));
+const data = {end,repos};
+const readme = await readFile('README.md','utf8');
+if(!readme.includes('<!-- activity:start -->')||!readme.includes('<!-- activity:end -->')) throw new Error('Missing timeline markers');
+const next = readme.replace(/<!-- activity:start -->[\s\S]*?<!-- activity:end -->/,()=>timeline(data));
+await writeFile('assets/profile/activity.svg',render(data));
+await writeFile('README.md',next);
+console.log('Updated public repository activity:',repos.reduce((s,r)=>s+r.count,0),'commits');
