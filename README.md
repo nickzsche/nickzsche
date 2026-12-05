@@ -4,7 +4,7 @@
 
 <p align="center">
 <a href="https://zerosixlab.com/"><img width="215" height="42" src="./assets/profile/link-studio.svg" alt="ZEROSIXLAB"/></a>
-<a href="https://linkedin.com/in/sahanhasret"><img width="195" height="42" src="./assets/profile/link-linkedin.svg" alt="LINKEDIN"/></a>
+<a href="https://www.linkedin.com/in/nickzsche/"><img width="195" height="42" src="./assets/profile/link-linkedin.svg" alt="LINKEDIN"/></a>
 <a href="https://www.udemy.com/user/sahanhasret/"><img width="175" height="42" src="./assets/profile/link-udemy.svg" alt="UDEMY"/></a>
 <a href="https://github.com/nickzsche?tab=repositories"><img width="253" height="42" src="./assets/profile/link-repos.svg" alt="ALL REPOSITORIES"/></a>
 </p>
@@ -75,7 +75,7 @@
 <h2><img width="960" src="./assets/profile/heading-connect.svg" alt="05 / Connect"/></h2>
 
 <table>
-<tr><td width="50%"><a href="https://zerosixlab.com/"><img width="460" src="./assets/profile/contact-zerosixlab.svg" alt="ZEROSIXLAB — PRODUCTS / STUDIO"/></a></td><td width="50%"><a href="https://linkedin.com/in/sahanhasret"><img width="460" src="./assets/profile/contact-linkedin.svg" alt="LINKEDIN — PROFESSIONAL NETWORK"/></a></td></tr>
+<tr><td width="50%"><a href="https://zerosixlab.com/"><img width="460" src="./assets/profile/contact-zerosixlab.svg" alt="ZEROSIXLAB — PRODUCTS / STUDIO"/></a></td><td width="50%"><a href="https://www.linkedin.com/in/nickzsche/"><img width="460" src="./assets/profile/contact-linkedin.svg" alt="LINKEDIN — PROFESSIONAL NETWORK"/></a></td></tr>
 <tr><td width="50%"><a href="https://github.com/nickzsche"><img width="460" src="./assets/profile/contact-github.svg" alt="GITHUB — OPEN SOURCE / CODE"/></a></td><td width="50%"><a href="https://www.udemy.com/user/sahanhasret/"><img width="460" src="./assets/profile/contact-udemy.svg" alt="UDEMY — LEARN / COURSES"/></a></td></tr>
 </table>
 
