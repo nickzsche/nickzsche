@@ -2,11 +2,11 @@
 
 <img width="960" src="./assets/profile/hero.svg" alt="Şahan Hasret — ZeroSixLab. I build systems that ship."/>
 
-## ?ahan Hasret ? Full-stack developer
+## Şahan Hasret · Full-stack developer
 
-I build developer tools, AI assistants, and offline-first apps at [ZeroSixLab](https://zerosixlab.com/) in Ankara, T?rkiye.
+I build developer tools, AI assistants, and offline-first apps at [ZeroSixLab](https://zerosixlab.com/) in Ankara, Türkiye.
 
-[3D portfolio](https://nickzsche.github.io/nickzsche/) ? [LinkedIn](https://www.linkedin.com/in/nickzsche/) ? [Udemy](https://www.udemy.com/user/sahanhasret/) ? [Repositories](https://github.com/nickzsche?tab=repositories)
+[3D portfolio](https://nickzsche.github.io/nickzsche/) · [LinkedIn](https://www.linkedin.com/in/nickzsche/) · [Udemy](https://www.udemy.com/user/sahanhasret/) · [Repositories](https://github.com/nickzsche?tab=repositories)
 
 <a href="https://nickzsche.github.io/nickzsche/"><img width="960" src="./assets/profile/portal.svg" alt="Launch the interactive Three.js portfolio"/></a>
 
