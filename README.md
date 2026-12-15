@@ -2,37 +2,28 @@
 
 <img width="960" src="./assets/profile/hero.svg" alt="Şahan Hasret — ZeroSixLab. I build systems that ship."/>
 
-<p align="center">
-<a href="https://zerosixlab.com/"><img width="215" height="42" src="./assets/profile/link-studio.svg" alt="ZEROSIXLAB"/></a>
-<a href="https://www.linkedin.com/in/nickzsche/"><img width="195" height="42" src="./assets/profile/link-linkedin.svg" alt="LINKEDIN"/></a>
-<a href="https://www.udemy.com/user/sahanhasret/"><img width="175" height="42" src="./assets/profile/link-udemy.svg" alt="UDEMY"/></a>
-<a href="https://github.com/nickzsche?tab=repositories"><img width="253" height="42" src="./assets/profile/link-repos.svg" alt="ALL REPOSITORIES"/></a>
-</p>
+## ?ahan Hasret ? Full-stack developer
 
-<img width="960" src="./assets/profile/identity.svg" alt="Software engineer · Founder · Open-source builder. Ankara, Türkiye — AI agents, developer tools, application security &amp; product engineering."/>
+I build developer tools, AI assistants, and offline-first apps at [ZeroSixLab](https://zerosixlab.com/) in Ankara, T?rkiye.
+
+[3D portfolio](https://nickzsche.github.io/nickzsche/) ? [LinkedIn](https://www.linkedin.com/in/nickzsche/) ? [Udemy](https://www.udemy.com/user/sahanhasret/) ? [Repositories](https://github.com/nickzsche?tab=repositories)
 
 <a href="https://nickzsche.github.io/nickzsche/"><img width="960" src="./assets/profile/portal.svg" alt="Launch the interactive Three.js portfolio"/></a>
-
-<p align="center">
-<a href="https://nickzsche.github.io/nickzsche/"><img width="255" height="42" src="./assets/profile/link-launch.svg" alt="LAUNCH 3D PORTFOLIO"/></a>
-<a href="https://github.com/nickzsche/nickzsche/tree/main/docs"><img width="195" height="42" src="./assets/profile/link-source.svg" alt="SOURCE CODE"/></a>
-</p>
 
 </div>
 
 <h2><img width="960" src="./assets/profile/heading-selected-systems.svg" alt="01 / Selected systems"/></h2>
 
-<table>
-<tr><td width="50%"><a href="https://github.com/nickzsche/bukalemun"><img src="./assets/profile/bukalemun.svg" width="440" alt="BUKALEMUN — One toolkit. Fifty visual worlds."/></a></td><td width="50%"><a href="https://github.com/nickzsche/salvo"><img src="./assets/profile/salvo.svg" width="440" alt="SALVO — Ship the package you actually built."/></a></td></tr>
-<tr><td width="50%"><a href="https://github.com/nickzsche/Ai-Pacino"><img src="./assets/profile/ai-pacino.svg" width="440" alt="AI PACINO — A streaming terminal coding companion."/></a></td><td width="50%"><a href="https://github.com/nickzsche/nexus"><img src="./assets/profile/nexus.svg" width="440" alt="NEXUS — A real-time desktop AI assistant."/></a></td></tr>
-<tr><td width="50%"><a href="https://github.com/nickzsche/Umay"><img src="./assets/profile/umay.svg" width="440" alt="UMAY — Notes, ideas and project context."/></a></td><td width="50%"><a href="https://github.com/nickzsche/engram"><img src="./assets/profile/engram.svg" width="440" alt="ENGRAM — A private, offline-first second brain."/></a></td></tr>
-<tr><td width="50%"><a href="https://github.com/nickzsche/qrovia"><img src="./assets/profile/qrovia.svg" width="440" alt="QROVIA — Dynamic QR codes. Editable destinations."/></a></td><td width="50%"><a href="https://github.com/nickzsche/billora"><img src="./assets/profile/billora.svg" width="440" alt="BILLORA — Invoicing for independent businesses."/></a></td></tr>
-</table>
-
-<p align="center">
-<a href="https://bukalemun.zerosixlab.com/"><img width="260" height="42" src="./assets/profile/link-demo.svg" alt="BUKALEMUN LIVE DEMO"/></a>
-<a href="https://github.com/nickzsche?tab=repositories"><img width="253" height="42" src="./assets/profile/link-repos.svg" alt="ALL REPOSITORIES"/></a>
-</p>
+| Project | What it does |
+| --- | --- |
+| [Bukalemun](https://github.com/nickzsche/bukalemun) | Switch between 50 visual styles with one dependency-free CSS and JavaScript toolkit. |
+| [Salvo](https://github.com/nickzsche/salvo) | Check package contents, build output, and version numbers before publishing to npm. |
+| [AI Pacino](https://github.com/nickzsche/Ai-Pacino) | Chat with Claude in the terminal and keep session history in local SQLite storage. |
+| [Nexus](https://github.com/nickzsche/nexus) | Talk to a desktop assistant in real time using Gemini Live. |
+| [Umay](https://github.com/nickzsche/Umay) | Organize notes and project ideas in an AI-assisted desktop app. |
+| [Engram](https://github.com/nickzsche/engram) | Write and search notes offline in your browser without an account. |
+| [Qrovia](https://github.com/nickzsche/qrovia) | Update the destination of a QR code after printing it. |
+| [Billora](https://github.com/nickzsche/billora) | Create invoices and track business expenses. |
 
 <h2><img width="960" src="./assets/profile/heading-engineering-stack.svg" alt="02 / Engineering stack"/></h2>
 
@@ -67,17 +58,6 @@
 <a href="https://github.com/nickzsche/salvo/commit/f6c6c0f4249fbeb811a0f0ff7d6635cd9b66ef09"><img width="960" src="./assets/profile/commit-6.svg" alt="salvo: fix: detect missing declared npm package paths (f6c6c0f)"/></a>
 
 <!-- activity:end -->
-
-<h2><img width="960" src="./assets/profile/heading-engineering-dna.svg" alt="04 / Engineering DNA"/></h2>
-
-<img width="960" src="./assets/profile/dna.svg" alt="Intelligent systems, reliable systems and useful products"/>
-
-<h2><img width="960" src="./assets/profile/heading-connect.svg" alt="05 / Connect"/></h2>
-
-<table>
-<tr><td width="50%"><a href="https://zerosixlab.com/"><img width="460" src="./assets/profile/contact-zerosixlab.svg" alt="ZEROSIXLAB — PRODUCTS / STUDIO"/></a></td><td width="50%"><a href="https://www.linkedin.com/in/nickzsche/"><img width="460" src="./assets/profile/contact-linkedin.svg" alt="LINKEDIN — PROFESSIONAL NETWORK"/></a></td></tr>
-<tr><td width="50%"><a href="https://github.com/nickzsche"><img width="460" src="./assets/profile/contact-github.svg" alt="GITHUB — OPEN SOURCE / CODE"/></a></td><td width="50%"><a href="https://www.udemy.com/user/sahanhasret/"><img width="460" src="./assets/profile/contact-udemy.svg" alt="UDEMY — LEARN / COURSES"/></a></td></tr>
-</table>
 
 <div align="center">
 
