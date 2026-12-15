@@ -2,11 +2,17 @@
 
 <img width="960" src="./assets/profile/hero.svg" alt="Şahan Hasret — ZeroSixLab. I build systems that ship."/>
 
-## Şahan Hasret · Full-stack developer
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/profile/identity-mobile.svg">
+  <img width="960" src="./assets/profile/identity.svg" alt="Şahan Hasret · Full-stack developer at ZeroSixLab · Ankara, Türkiye. I build developer tools, AI assistants, and offline-first apps.">
+</picture>
 
-I build developer tools, AI assistants, and offline-first apps at [ZeroSixLab](https://zerosixlab.com/) in Ankara, Türkiye.
-
-[3D portfolio](https://nickzsche.github.io/nickzsche/) · [LinkedIn](https://www.linkedin.com/in/nickzsche/) · [Udemy](https://www.udemy.com/user/sahanhasret/) · [Repositories](https://github.com/nickzsche?tab=repositories)
+<p align="center">
+<a href="https://zerosixlab.com/"><picture><source media="(max-width: 600px)" srcset="./assets/profile/link-studio-mobile.svg"><img src="./assets/profile/link-studio.svg" alt="ZeroSixLab"/></picture></a>
+<a href="https://www.linkedin.com/in/nickzsche/"><picture><source media="(max-width: 600px)" srcset="./assets/profile/link-linkedin-mobile.svg"><img src="./assets/profile/link-linkedin.svg" alt="LinkedIn"/></picture></a>
+<a href="https://www.udemy.com/user/sahanhasret/"><picture><source media="(max-width: 600px)" srcset="./assets/profile/link-udemy-mobile.svg"><img src="./assets/profile/link-udemy.svg" alt="Udemy"/></picture></a>
+<a href="https://github.com/nickzsche?tab=repositories"><picture><source media="(max-width: 600px)" srcset="./assets/profile/link-repos-mobile.svg"><img src="./assets/profile/link-repos.svg" alt="Repositories"/></picture></a>
+</p>
 
 <a href="https://nickzsche.github.io/nickzsche/"><img width="960" src="./assets/profile/portal.svg" alt="Launch the interactive Three.js portfolio"/></a>
 

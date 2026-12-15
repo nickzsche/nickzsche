@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="160" viewBox="0 0 380 160">
+<title>Şahan Hasret · Full-stack developer at ZeroSixLab · Ankara, Türkiye. I build developer tools, AI assistants, and offline-first apps.</title>
+<defs><linearGradient id="bg"><stop stop-color="#2d1b11"/><stop offset="1" stop-color="#15110f"/></linearGradient></defs>
+<rect x="1" y="1" width="378" height="158" rx="10" fill="url(#bg)" stroke="#805033" stroke-width="1.5"/>
+<rect x="1" y="17" width="4" height="126" rx="2" fill="#f0a15c"/>
+<g font-family="Arial, sans-serif"><text x="22" y="38" font-size="24" fill="#fff0db" font-weight="700">Şahan Hasret</text><text x="22" y="63" font-size="16" fill="#f0a15c" font-weight="700">Full-stack developer at ZeroSixLab</text><text x="22" y="96" font-size="15" fill="#f6e4cf" font-weight="400">I build developer tools, AI assistants,</text><text x="22" y="116" font-size="15" fill="#f6e4cf" font-weight="400">and offline-first apps.</text><text x="22" y="143" font-size="13" fill="#efad75" font-weight="400">Ankara, Türkiye</text></g>
+</svg>
