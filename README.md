@@ -35,9 +35,9 @@
 
 <h2><img width="960" src="./assets/profile/heading-engineering-activity.svg" alt="03 / Engineering activity"/></h2>
 
-<img width="960" src="./assets/profile/activity.svg" alt="Commit activity for eight selected public projects over the last 12 weeks"/>
+<img width="960" src="./assets/profile/activity.svg" alt="Commit activity for featured public and private repositories over the last 12 weeks"/>
 
-<img width="960" src="./assets/profile/activity-note.svg" alt="Default-branch commits across the eight featured public repositories, including merges. Not a personal contribution count."/>
+<img width="960" src="./assets/profile/activity-note.svg" alt="Includes default-branch commits and merges across eight featured public repos and all owned private repos. Private activity is grouped by day. Counts include all contributors."/>
 
 <p align="center">
 <a href="https://github.com/nickzsche?tab=overview"><img width="310" height="42" src="./assets/profile/link-history.svg" alt="FULL CONTRIBUTION HISTORY"/></a>

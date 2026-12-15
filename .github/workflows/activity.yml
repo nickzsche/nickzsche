@@ -1,4 +1,4 @@
-name: Refresh public project activity
+name: Refresh project activity
 on:
   schedule:
     - cron: '23 4 * * *'
@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - 'scripts/refresh-activity.mjs'
+      - 'assets/profile/private-totals.json'
       - '.github/workflows/activity.yml'
 permissions:
   contents: write
