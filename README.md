@@ -14,16 +14,12 @@ I build developer tools, AI assistants, and offline-first apps at [ZeroSixLab](h
 
 <h2><img width="960" src="./assets/profile/heading-selected-systems.svg" alt="01 / Selected systems"/></h2>
 
-| Project | What it does |
-| --- | --- |
-| [Bukalemun](https://github.com/nickzsche/bukalemun) | Switch between 50 visual styles with one dependency-free CSS and JavaScript toolkit. |
-| [Salvo](https://github.com/nickzsche/salvo) | Check package contents, build output, and version numbers before publishing to npm. |
-| [AI Pacino](https://github.com/nickzsche/Ai-Pacino) | Chat with Claude in the terminal and keep session history in local SQLite storage. |
-| [Nexus](https://github.com/nickzsche/nexus) | Talk to a desktop assistant in real time using Gemini Live. |
-| [Umay](https://github.com/nickzsche/Umay) | Organize notes and project ideas in an AI-assisted desktop app. |
-| [Engram](https://github.com/nickzsche/engram) | Write and search notes offline in your browser without an account. |
-| [Qrovia](https://github.com/nickzsche/qrovia) | Update the destination of a QR code after printing it. |
-| [Billora](https://github.com/nickzsche/billora) | Create invoices and track business expenses. |
+<p align="center">
+<a href="https://github.com/nickzsche/bukalemun"><img width="50%" src="./assets/profile/bukalemun.svg" alt="BUKALEMUN - 50 themes in one CSS and JS toolkit."/></a><a href="https://github.com/nickzsche/salvo"><img width="50%" src="./assets/profile/salvo.svg" alt="SALVO - Check npm packages before publishing."/></a><br/>
+<a href="https://github.com/nickzsche/Ai-Pacino"><img width="50%" src="./assets/profile/ai-pacino.svg" alt="AI PACINO - Chat with Claude in your terminal."/></a><a href="https://github.com/nickzsche/nexus"><img width="50%" src="./assets/profile/nexus.svg" alt="NEXUS - Talk to Gemini Live on your desktop."/></a><br/>
+<a href="https://github.com/nickzsche/Umay"><img width="50%" src="./assets/profile/umay.svg" alt="UMAY - Organize project notes with AI."/></a><a href="https://github.com/nickzsche/engram"><img width="50%" src="./assets/profile/engram.svg" alt="ENGRAM - Keep notes offline in your browser."/></a><br/>
+<a href="https://github.com/nickzsche/qrovia"><img width="50%" src="./assets/profile/qrovia.svg" alt="QROVIA - Change QR links after printing."/></a><a href="https://github.com/nickzsche/billora"><img width="50%" src="./assets/profile/billora.svg" alt="BILLORA - Track invoices and expenses."/></a>
+</p>
 
 <h2><img width="960" src="./assets/profile/heading-engineering-stack.svg" alt="02 / Engineering stack"/></h2>
 
